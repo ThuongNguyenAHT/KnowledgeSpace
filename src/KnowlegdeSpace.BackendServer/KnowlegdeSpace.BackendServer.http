@@ -1,0 +1,6 @@
+@KnowlegdeSpace.BackendServer_HostAddress = http://localhost:5150
+
+GET {{KnowlegdeSpace.BackendServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
